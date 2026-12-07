@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="orbit_bg">#000000</color>
+    <color name="orbit_surface">#050505</color>
+    <color name="orbit_fg">#F2F2F2</color>
+    <color name="orbit_muted">#8F8F8F</color>
+    <color name="orbit_meta">#B3B3B3</color>
+    <color name="orbit_line">#262626</color>
+    <color name="orbit_line_strong">#4D4D4D</color>
+    <color name="orbit_rail">#333333</color>
+    <color name="orbit_planet_center">#151515</color>
+    <color name="orbit_planet_stroke">#1C1C1C</color>
+    <color name="orbit_ring_stroke">#222222</color>
+</resources>

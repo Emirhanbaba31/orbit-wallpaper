@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="26dp"
+    android:height="24dp"
+    android:viewportWidth="26"
+    android:viewportHeight="24">
+    <!-- Planet -->
+    <path
+        android:fillColor="#F2F2F2"
+        android:pathData="M13,7a5,5 0 1,0 0,10a5,5 0 1,0 0,-10z" />
+    <!-- Tilted ring (-25 deg around center 13,12) -->
+    <group
+        android:pivotX="13"
+        android:pivotY="12"
+        android:rotation="-25">
+        <path
+            android:pathData="M1,12a12,4 0 1,0 24,0a12,4 0 1,0 -24,0z"
+            android:strokeWidth="1.2"
+            android:strokeColor="#F2F2F2" />
+    </group>
+</vector>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Orbit</string>
+    <string name="app_brand">ORBIT</string>
+    <string name="app_subtitle">video duvar kağıdı</string>
+    <string name="wallpaper_description">Minimal video duvar kağıdı</string>
+
+    <string name="empty_title">Bir video seç</string>
+    <string name="empty_hint">mp4, mkv, webm, mov</string>
+    <string name="loading_video">Video hazırlanıyor…</string>
+
+    <string name="section_source">KAYNAK</string>
+    <string name="btn_pick_video">Video seç…</string>
+
+    <string name="section_playback">OYNATMA</string>
+    <string name="btn_set_wallpaper">Duvar kağıdı yap</string>
+    <string name="btn_pause">Duraklat</string>
+    <string name="btn_resume">Devam et</string>
+    <string name="btn_remove">Kaldır</string>
+
+    <string name="section_audio">SES</string>
+    <string name="label_mute">Sessiz</string>
+    <string name="hint_mute">Videonun sesini kapatır</string>
+    <string name="cd_volume_slider">Ses düzeyi</string>
+    <string name="volume_percent_fmt">%1$d%%</string>
+
+    <string name="label_autopause">Akıllı duraklatma</string>
+    <string name="hint_autopause">Ana ekran görünmeyince video kod çözücüyü serbest bırakır</string>
+
+    <string name="status_no_video">VİDEO SEÇİLMEDİ</string>
+    <string name="status_off">KAPALI</string>
+    <string name="status_paused">DURAKLATILDI</string>
+    <string name="status_playing">OYNATILIYOR</string>
+
+    <string name="footer_note">Orbit canlı duvar kağıdı olarak sistemle birlikte çalışır; kilit açıldıktan sonra yeniden başlatmalarda otomatik korunur.</string>
+
+    <string name="err_import_failed">Video kopyalanamadı. Lütfen başka bir dosya deneyin.</string>
+    <string name="err_video_unsupported">Video açılamadı veya bu cihazda desteklenmiyor.</string>
+    <string name="err_wallpaper_picker">Canlı duvar kağıdı seçici bu cihazda açılamadı.</string>
+    <string name="err_wallpaper_clear">Duvar kağıdı sıfırlanamadı.</string>
+    <string name="msg_wallpaper_removed">Normal duvar kağıdına dönüldü.</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="true">
+        <shape android:shape="oval">
+            <solid android:color="@color/orbit_bg" />
+            <stroke android:width="4dp" android:color="@android:color/transparent" />
+            <size android:width="22dp" android:height="22dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="@color/orbit_muted" />
+            <stroke android:width="4dp" android:color="@android:color/transparent" />
+            <size android:width="22dp" android:height="22dp" />
+        </shape>
+    </item>
+</selector>
